@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --burgundy: #350B0D;
+  --maroon: #210607;
+  --antique-gold: #C69A50;
+  --champagne-gold: #E6C58B;
+  --ivory: #F8F2E9;
+  --cream: #F4EADF;
+  --dark-text: #2B1916;
+}
+
+@theme inline {
+  --color-burgundy: #350B0D;
+  --color-maroon: #210607;
+  --color-gold: #C69A50;
+  --color-champagne: #E6C58B;
+  --color-ivory: #F8F2E9;
+  --color-cream: #F4EADF;
+  --color-ink: #2B1916;
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--dark-text);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: rgba(198, 154, 80, 0.18);
+}
+
+.font-heritage {
+  font-family: var(--font-serif);
+}
+
+.gold-hairline {
+  border-color: rgba(198, 154, 80, 0.35);
+}
+
+.luxury-shadow {
+  box-shadow: 0 12px 32px -8px rgba(33, 6, 7, 0.12);
+}
+
+.zari-pattern {
+  background-image: radial-gradient(rgba(198, 154, 80, 0.14) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
